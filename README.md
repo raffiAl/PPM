@@ -71,8 +71,7 @@ lib/
 
 | Tampilan                              | Nama file                                   |
 | ------------------------------------- | ------------------------------------------- |
-| Tab Beranda                           | `screenshots/beranda.png` <img width="522" height="1027" alt="image" src="https://github.com/user-attachments/assets/c9cd67ff-ffb3-403c-8d46-0709c6ef3e52" />
-                   |
+| Tab Beranda                           | `screenshots/beranda.png`                   |
 | Tab Jadwal                            | `screenshots/jadwal.png`                    |
 | Tab Checklist                         | `screenshots/checklist.png`                 |
 | Tab Panduan                           | `screenshots/panduan.png`                   |
